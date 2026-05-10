@@ -1,0 +1,33 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* COLORS */
+:root {
+  --navy: #0f172a;
+  --teal: #14b8a6;
+  --white: #ffffff;
+}
+
+/* BODY STYLE */
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* NAVIGATION */
+nav {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 60px;
+}
+
+/* HERO TEXT */
+h1 {
+  font-size: 64px;
+}
